@@ -1,3 +1,11 @@
+## Source
+* [E-mail templates](https://loveletters.brainmeasures.com)
+* [More email templates](https://www.writeexpress.com/)
+
+
+***
+
+
 Dear …
 
 It is my pleasure to announce to you that I have recently joined __(name of organization)___ as their new __(position name)__. Please allow me to introduce myself to you. My name is __(name)__, the newest member of __(organization name)__, and I bring with me, __(#)__ years experience in the __(type field)__ field. My diversified experience in this field has included __(briefly list a couple important facets that you are familiar with)__, which will prove to be very useful in the __(type)__ __(programs/services)__ that we offer. 
